@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--ff);
+  color: var(--text-color-secondary);
+}
+
+:root {
+  --brand-color: #EF5F4C;
+  --surface-color: #F5F5F5;
+  --text-color-primary: #313131;
+  --text-color-secondary: #6C6C6C;
+  --ff: "Poppins", sans-serif;
+}
+
+.container {
+  max-width: 1280px;
+  padding-inline: 32px;
+  margin-inline: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
