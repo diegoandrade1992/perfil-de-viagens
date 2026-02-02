@@ -12,6 +12,7 @@
   --text-color-primary: #313131;
   --text-color-secondary: #6C6C6C;
   --ff: "Poppins", sans-serif;
+  --sm: 400 14px/170% var(--ff);
 }
 
 .container {

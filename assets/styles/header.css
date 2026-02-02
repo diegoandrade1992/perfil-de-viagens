@@ -1,27 +1,94 @@
 header {
   background-color: var(--surface-color);
-  padding-block: 20px;
 }
 
 header nav {
   display: flex;
   justify-content: space-between;
+  padding-block: 20px;
+  font: 400 16px/150% var(--ff);
 }
 
-header ul {
+header .menu-mobile, header .menu-desktop {
   display: flex;
   align-items: center;
   gap: 20px;
   list-style: none;
 }
 
-header ul .profile-img {
+header .profile-picture {
   width: 40px;
   height: 40px;
   object-fit: cover;
   border-radius: 50%;
 }
 
-header a {
-  font: 400 16px/150% var(--ff);
+header .menu-desktop {
+  display: none;
+}
+
+header .about {
+  padding-block: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about .profile {
+  width: 296px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about h1 {
+  font: 700 24px/125% var(--ff);
+  color: var(--text-color-primary);
+  margin-bottom: 8px;
+}
+
+.about p {
+  font: 400 14px/170% var(--ff);
+}
+
+.about .profile img {
+  width: 120px;
+  height: 120px;
+}
+
+.about .info {
+  width: 280px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about .info li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (width >= 80rem) {
+  header .menu-desktop {
+    display: flex;
+  }
+
+  header .about {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .about .profile {
+    width: 592px;
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  .about .profile img {
+    width: 176px;
+    height: 176px;
+  }
 }
