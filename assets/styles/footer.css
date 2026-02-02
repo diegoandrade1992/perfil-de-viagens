@@ -1,0 +1,14 @@
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  text-align: center;
+  font: 14px/150% var(--ff);
+
+  & ul {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+  }
+}

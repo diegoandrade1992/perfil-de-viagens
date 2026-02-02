@@ -8,6 +8,7 @@
 
 :root {
   --brand-color: #EF5F4C;
+  --bg-color: #FFFFFF;
   --surface-color: #F5F5F5;
   --text-color-primary: #313131;
   --text-color-secondary: #6C6C6C;
@@ -15,13 +16,12 @@
   --sm: 400 14px/170% var(--ff);
 }
 
-.container {
-  max-width: 1280px;
-  padding-inline: 32px;
-  margin-inline: auto;
-}
-
 a {
   text-decoration: none;
   color: inherit;
+}
+
+.container {
+  max-width: 360px;
+  margin-inline: auto;
 }

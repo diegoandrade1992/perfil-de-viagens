@@ -1,0 +1,58 @@
+@media (width >= 80em) {
+  .container {
+    max-width: 1280px;
+  }
+
+  header nav {
+    font: 16px/150% var(--ff);
+    padding: 20px 32px;
+
+    & .menu-desktop {
+      display: flex;
+    }
+
+    & li:hover {
+      color: var(--brand-color);
+    }
+  }
+
+  header .about {
+    padding: 32px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    & .profile {
+      width: 592px;
+      flex-direction: row;
+      gap: 32px;
+
+      & h1 {
+        font: 700 32px/125% var(--ff);
+      }
+
+      & img {
+        width: 176px;
+        height: 176px;
+      }
+    }
+  }
+
+  main {
+    padding: 24px 32px;
+
+    & img {
+      width: 286px;
+      height: 286px;
+    }
+  }
+
+  footer {
+    padding: 24px 32px;
+    flex-direction: row;
+
+    & a {
+      margin-right: auto;
+    }
+  }
+}
